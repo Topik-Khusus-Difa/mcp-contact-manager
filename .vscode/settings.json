@@ -1,8 +1,0 @@
-{
-    "mcp.servers": {
-        "contact-manager-mcp": {
-            "command": "py",
-            "args": ["c:/Users/DIFFA/Downloads/mcp-contact-manager/server.py"]
-        }
-    }
-}
